@@ -2,8 +2,7 @@
 cms_editable: true
 title: Additional Resources for Hatch Act
 lead: ""
-faqs:
-  - {}
+faqs: []
 items:
   - heading: Hatch Act Reports
     links:
