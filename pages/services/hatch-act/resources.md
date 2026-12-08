@@ -6,12 +6,12 @@ faqs: []
 items:
   - heading: Hatch Act Reports
     links:
-      - name: Report of Prohibited Political Activity, Scott Bessent
-        url: https://osc.gov/~assets/report-of-prohibited-political-activity-scott-bessent.pdf
-      - name: Report of Prohibited Political Activity, Howard Lutnick
-        url: https://osc.gov/~assets/report-of-prohibited-political-activity-howard-lutnick.pdf
       - name: Report of Prohibited Political Activity, Kristi Noem
         url: https://osc.gov/~assets/report-of-prohibited-political-activity-kristi-noem.pdf
+      - name: Report of Prohibited Political Activity, Howard Lutnick
+        url: https://osc.gov/~assets/report-of-prohibited-political-activity-howard-lutnick.pdf
+      - name: Report of Prohibited Political Activity, Scott Bessent
+        url: https://osc.gov/~assets/report-of-prohibited-political-activity-scott-bessent.pdf
       - url: /~assets/docs/report-of-prohibited-political-activity-omalley.pdf
         name: Report of Prohibited Political Activity, Martin O'Malley
       - name: Report of Prohibited Political Activity, Carlos Del Toro
