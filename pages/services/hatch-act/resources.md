@@ -25,12 +25,12 @@ items:
   - heading: Hatch Act Reports
     links:
       - url: /~assets/docs/report-of-prohibited-political-activity-omalley.pdf
-        name: Report of Prohibited Political Activity, O'Malley
-      - name: Report of Prohibited Political Activity, Carlos Del Toro (HA-24-000104)
+        name: Report of Prohibited Political Activity, Martin O'Malley
+      - name: Report of Prohibited Political Activity, Carlos Del Toro
         url: /~assets/docs/report-of-prohibited-political-activity-carlos-del-toro-ha-24-000104.pdf
-      - name: Report of Prohibited Political Activity, Rachael Rollins (HA-22-000173)
+      - name: Report of Prohibited Political Activity, Rachael Rollins
         url: /~assets/docs/report-of-prohibited-political-activity-rachael-rollins-ha-22-000173.pdf
-      - name: Report of Prohibited Political Activity, Xavier Becerra (HA-22-000223)
+      - name: Report of Prohibited Political Activity, Xavier Becerra
         url: /~assets/docs/report-of-prohibited-political-activity-xavier-becerra-ha-22-000223.pdf
       - name: Investigation of Political Activities by Senior Trump Administration
           Officials During the 2020 Presidential Election
