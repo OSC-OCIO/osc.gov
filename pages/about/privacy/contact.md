@@ -7,5 +7,4 @@ eleventyNavigation:
   order: 7
   title: Contact Us
 ---
-
-The Office of the Clerk implements the agency's privacy program. The Clerk is the Senior Agency Official for Privacy (SAOP). The Clerk's contact information:
+The Information Law Unit implements the agency's privacy program. The Chief of ILU is Senior Agency Official for Privacy (SAOP) and Chief Privacy Officer. The Chief’s contact information:
