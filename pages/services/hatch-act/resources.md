@@ -63,6 +63,18 @@ items:
         url: /~assets/docs/a-guide-to-the-hatch-act-for-federal-employees.pdf
       - name: The Hatch Act and Most Federal Employees Poster
         url: /~assets/docs/the-hatch-act-and-most-federal-employees-poster.pdf
+  - heading: Hatch Act Videos
+    links:
+      - name: "Hatch Act: Overview"
+        url: https://www.youtube.com/watch?v=S0nMe1fGwNg
+      - name: "Hatch Act: Official Authority Prohibition"
+        url: https://www.youtube.com/watch?v=89WXjhMixpM
+      - name: "Hatch Act: State & Local Employees"
+        url: https://www.youtube.com/watch?v=0Czxhg6xYkM
+      - name: "Hatch Act: On Duty Prohibition"
+        url: https://www.youtube.com/watch?v=JdozmUcbK6E
+      - name: "Hatch Act: Solicitation Prohibition"
+        url: https://www.youtube.com/watch?v=hYOeYXnfV4o
 footnote: >-
   ## Hatch Act Videos
 
