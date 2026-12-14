@@ -76,9 +76,10 @@ units:
     pages:
       - directory
       - foia
-    phone1: (202) 804-7000
+    phone1: Alex Wood, Chief FOIA Officer
     email: foiarequest@osc.gov
     address: 1730 M Street, N.W., Suite 218, Washington, D.C., 20036-4505
+    phone2: (202) 804-7000
   - name: Certification Program
     pages:
       - directory
