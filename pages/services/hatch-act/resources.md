@@ -75,11 +75,7 @@ items:
         url: https://www.youtube.com/watch?v=JdozmUcbK6E
       - name: "Hatch Act: Solicitation Prohibition"
         url: https://www.youtube.com/watch?v=hYOeYXnfV4o
-footnote: >-
-  ## Hatch Act Videos
-
-
-  <div class="video-grid"> <div>{% youtube "https://www.youtube.com/watch?v=S0nMe1fGwNg&t=1s" %}</div>  <div>{% youtube "https://www.youtube.com/watch?v=0Czxhg6xYkM&t=1s" %}</div>  <div>{% youtube "https://www.youtube.com/watch?v=89WXjhMixpM" %}</div>  <div>{% youtube "https://www.youtube.com/watch?v=hYOeYXnfV4o" %}</div>  <div>{% youtube "https://www.youtube.com/watch?v=JdozmUcbK6E" %}</div></div>
+footnote: ""
 layout: layouts/resource-index
 eleventyNavigation:
   order: 9
