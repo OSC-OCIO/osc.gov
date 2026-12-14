@@ -7,7 +7,7 @@ eleventyNavigation:
 ---
 Freedom of Information Act (FOIA) requests must be submitted in writing by U.S. postal mail or other delivery service, e-mail, fax, or through our [Public Access Link (PAL)](https://osc.secureocp.com/) portal. The PAL allows you to submit a FOIA request online, as well as receive confirmations and updates on your pending request. (Online requests require use of an access account. [Click here](https://osc.secureocp.com/app/CreateRequester.aspx) to create your account.) If sent by U.S. postal mail or other delivery service, your letter should clearly be marked "FOIA Request" and be addressed to:
 
-FOIA Officer\
+Chief FOIA Officer (Alex Wood)\
 U.S. Office of Special Counsel\
 1730 M St., N.W. (Suite 218)\
 Washington, DC 20036-4505
