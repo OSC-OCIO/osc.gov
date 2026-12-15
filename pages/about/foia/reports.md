@@ -8,11 +8,17 @@ eleventyNavigation:
 items:
   - heading: Annual Reports
     links:
+      - name: Annual Report Fiscal Year 2026
+        url: /~assets/osc-fy26-final.pdf
+      - name: Annual Report Fiscal Year 2026 – DOJ Format
+        url: /~assets/osc-fy26-final.xml
+      - name: Annual Report Fiscal Year 2026 – Raw Data
+        url: /~assets/2026-annual-raw-data.csv
       - name: Annual Report Fiscal Year 2025
         url: /~assets/docs/annual-report-fiscal-year-2025.pdf
       - name: Annual Report Fiscal Year 2025 – DOJ Format
         url: /~assets/docs/annual-report-fiscal-year-2025-doj-format.xml
-      - name: Annual Report Fiscal Yeat 2025 – Raw Data
+      - name: Annual Report Fiscal Year 2025 – Raw Data
         url: /~assets/docs/annual-foia-report-fiscal-2025-raw-data.csv
       - name: Annual FOIA Report Fiscal 2024 Raw Data
         url: /~assets/docs/annual-foia-report-fiscal-2024-raw-data.csv
@@ -100,10 +106,14 @@ items:
         url: /~assets/docs/annual-foia-report-fiscal-year-2007.pdf
   - heading: Quarterly Reports
     links:
+      - name: OSC-2026-Q4
+        url: https://osc.gov/~assets/docs/osc-2026-q4-quarterly-foia-report.pdf
       - name: OSC-2026-Q3
         url: https://osc.gov/~assets/docs/osc-2026-q3-quarterly-foia-report.pdf
       - name: OSC-2026-Q2
         url: https://osc.gov/~assets/docs/osc-2026-q2-quarterly-foia-report.pdf
+      - url: https://osc.gov/~assets/docs/osc-2026-q1-quarterly-foia-report.pdf
+        name: OSC-2026-Q1
       - name: OSC-2025-Q2
         url: /~assets/docs/osc-2025-q2.pdf
       - name: OSC-2025-Q1
