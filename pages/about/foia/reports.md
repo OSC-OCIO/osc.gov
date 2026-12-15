@@ -8,6 +8,12 @@ eleventyNavigation:
 items:
   - heading: Annual Reports
     links:
+      - name: Annual Report Fiscal Year 2026
+        url: /~assets/osc-fy26-final.pdf
+      - name: Annual Report Fiscal Year 2026 – DOJ Format
+        url: /~assets/osc-fy26-final.xml
+      - name: Annual Report Fiscal Year 2026 – Raw Data
+        url: /~assets/2026-annual-raw-data.csv
       - name: Annual Report Fiscal Year 2025
         url: /~assets/docs/annual-report-fiscal-year-2025.pdf
       - name: Annual Report Fiscal Year 2025 – DOJ Format
