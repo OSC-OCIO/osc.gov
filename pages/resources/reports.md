@@ -242,21 +242,5 @@ items:
       - name: Strategic Plan FY2017-2022
         url: /~assets/docs/strategic-plan-fy2017-2022.pdf
   - heading: Other Reports
-    links:
-      - name: OSC Lapse Plan September 2025
-        url: /~assets/docs/osc-lapse-plan-september-2025.pdf
-      - name: ADR Mediation Survey Follow-Up
-        url: /~assets/docs/adr-mediation-survey-follow-up.docx
-      - name: ADR Mediation Survey
-        url: /~assets/docs/adr-mediation-survey.docx
-      - name: OSC Excepted Employee List 24 September 2021
-        url: /~assets/docs/osc-excepted-employee-list-24-september-2021.pdf
-      - name: Proposed OSC 2021 PPP-RDU Annual Survey
-        url: /~assets/docs/proposed-osc-2021-ppp-rdu-annual-survey.pdf
-      - name: Proposed OSC USERRA 2021 ANNUAL SURVEY QUESTIONS
-        url: /~assets/docs/proposed-osc-userra-2021-annual-survey-questions.pdf
-      - name: Proposed OSC Disclosure unit 2021 ANNUAL SURVEY QUESTIONS
-        url: /~assets/docs/proposed-osc-disclosure-unit-2021-annual-survey-questions.pdf
-      - name: ADR Program Evaluation March 2020
-        url: /~assets/docs/adr-program-evaluation-march-2020.pdf
+    links: []
 ---
