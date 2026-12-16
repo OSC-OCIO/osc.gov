@@ -9,7 +9,7 @@ WASHINGTON, D.C./December 16, 2026 – The U.S. Office of Special Counsel (OSC) 
 
 In September 2022, Todd Bednarek was employed as a CBP Officer in New York when he left for active duty in the U.S. Navy. After his release from such duty in October 2022, Bednarek requested to return to his position as a CBP Officer, but CBP did not reinstate him.
 
-Bednarek subsequently filed a complaint under the Uniformed Services Employment and Reemployment Rights Act (USERRA) with the U.S. Department of Labor’s Veterans Employment & Training Service, which investigated his complaint and found in his favor. When Bednarek and CBP were unable to resolve the matter, Bednarek requested referral of his complaint to OSC. Under USERRA, OSC is authorized to represent servicemembers employed by federal agencies in USERRA appeals to the U.S. Merit System Protection Board (MSPB). 
+Bednarek subsequently filed a complaint under the Uniformed Services Employment and Reemployment Rights Act (USERRA) with the U.S. Department of Labor’s Veterans Employment & Training Service, which investigated his complaint and found in his favor. When Bednarek and CBP were unable to resolve the matter, Bednarek requested referral of his complaint to OSC. Under USERRA, OSC is authorized to represent service members employed by federal agencies in USERRA appeals to the U.S. Merit System Protection Board (MSPB). 
 
 OSC determined that Bednarek was entitled to reinstatement rights under USERRA and filed an appeal with the MSPB on his behalf to enforce those rights. The parties then agreed to settle for monetary compensation in exchange for dismissal of the appeal.
 
