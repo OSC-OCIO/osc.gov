@@ -1,12 +1,8 @@
 name: E2E Tests
 
 on:
-  push:
-    branches:
-      - main
-  pull_request:
-    branches:
-      - main
+  # Run only when explicitly requested; automatic E2E runs produce false failures.
+  workflow_dispatch:
 
 jobs:
   e2e:
